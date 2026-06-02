@@ -1,0 +1,43 @@
+FUND MASTER EXPLORATION SUMMARY
+
+Fund Houses Identified: 10
+
+SBI Mutual Fund
+ HDFC Mutual Fund
+ ICICI Prudential MF
+ Nippon India MF
+ Kotak Mahindra MF
+ Axis Mutual Fund
+ Aditya Birla Sun Life MF
+ UTI Mutual Fund
+ Mirae Asset MF
+ DSP Mutual Fund
+
+Categories:
+
+ Equity
+ Debt
+
+Sub-Categories:
+
+ Large Cap
+ Small Cap
+ Mid Cap
+ Flexi Cap
+ Large & Mid Cap
+ Value
+ ELSS
+ Index
+ Index/ETF
+ Liquid
+ Short Duration
+ Gilt
+
+Risk Categories:
+
+ Low
+ Moderate
+ Moderately High
+ High
+ Very High
+

@@ -1,0 +1,11 @@
+AMFI CODE VALIDATION
+
+Total Fund Master Codes: 40
+Total NAV History Codes: 40
+Missing Codes: 0
+
+Result:
+All AMFI scheme codes present in the fund master dataset are available in the NAV history dataset.
+
+Data Integrity Status:
+PASS

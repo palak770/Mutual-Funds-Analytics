@@ -1,0 +1,55 @@
+DATA QUALITY SUMMARY
+
+Dataset Count: 10
+
+01_fund_master.csv
+Shape: (40,15)
+ Missing Values: 0
+ Duplicates: 0
+
+02_nav_history.csv
+ Shape: (46000,3)
+ Missing Values: 0
+ Duplicates: 0
+
+03_aum_by_fund_house.csv
+ Shape: (90,5)
+ Missing Values: 0
+ Duplicates: 0
+
+04_monthly_sip_inflows.csv
+ Shape: (48,6)
+ Missing Values:
+ yoy_growth_pct = 12
+ Duplicates: 0
+
+05_category_inflows.csv
+ Missing Values: 0
+ Duplicates: 0
+
+06_industry_folio_count.csv
+ Missing Values: 0
+ Duplicates: 0
+
+07_scheme_performance.csv
+ Missing Values: 0
+ Duplicates: 0
+
+08_investor_transactions.csv
+ Missing Values: 0
+ Duplicates: 0
+
+09_portfolio_holdings.csv
+ Missing Values: 0
+ Duplicates: 0
+
+10_benchmark_indices.csv
+ Missing Values: 0
+ Duplicates: 0
+
+Overall Data Quality:
+Good
+
+Anomalies Found:
+1. yoy_growth_pct has 12 missing values.
+2. Date columns are currently object datatype and should be converted to datetime during preprocessing.
